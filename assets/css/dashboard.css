@@ -1,0 +1,228 @@
+/*=========================================================
+                    DASHBOARD PAGE
+=========================================================*/
+
+.dashboard-page {
+  padding: 100px 0;
+
+  background: #f8f9fb;
+
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  text-align: center;
+
+  margin-bottom: 45px;
+}
+
+.dashboard-header h1 {
+  font-size: 42px;
+
+  font-weight: 800;
+
+  margin-bottom: 12px;
+}
+
+.dashboard-header p {
+  font-size: 16px;
+
+  color: #666;
+}
+
+/*=========================================================
+                    STATS
+=========================================================*/
+
+.stats-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 25px;
+
+  margin-bottom: 45px;
+}
+
+.stat-card {
+  background: #fff;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  text-align: center;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+
+  transition: 0.35s;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card i {
+  font-size: 34px;
+
+  color: var(--primary);
+
+  margin-bottom: 18px;
+}
+
+.stat-card h2 {
+  font-size: 32px;
+
+  font-weight: 800;
+
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  font-size: 15px;
+
+  color: #666;
+}
+
+/*=========================================================
+                    ORDERS TABLE
+=========================================================*/
+
+.dashboard-orders {
+  background: #fff;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+
+  margin-bottom: 35px;
+
+  overflow-x: auto;
+}
+
+.dashboard-orders h2 {
+  font-size: 28px;
+
+  margin-bottom: 25px;
+}
+
+.dashboard-orders table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 650px;
+}
+
+.dashboard-orders th,
+.dashboard-orders td {
+  padding: 18px;
+
+  border-bottom: 1px solid #ececec;
+
+  text-align: left;
+}
+
+.dashboard-orders th {
+  font-weight: 700;
+
+  background: #fafafa;
+}
+
+/*=========================================================
+                    STATUS
+=========================================================*/
+
+.status {
+  padding: 8px 16px;
+
+  border-radius: 50px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  display: inline-block;
+}
+
+.status.delivered {
+  background: #d1fae5;
+
+  color: #047857;
+}
+
+.status.shipping {
+  background: #dbeafe;
+
+  color: #1d4ed8;
+}
+
+.status.pending {
+  background: #fef3c7;
+
+  color: #b45309;
+}
+
+/*=========================================================
+                    ACTIONS
+=========================================================*/
+
+.dashboard-actions {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 18px;
+}
+
+.dashboard-actions a {
+  text-decoration: none;
+}
+
+/*=========================================================
+                    RESPONSIVE
+=========================================================*/
+
+@media (max-width: 992px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-page {
+    padding: 70px 0;
+  }
+
+  .dashboard-header h1 {
+    font-size: 34px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-actions {
+    flex-direction: column;
+  }
+
+  .dashboard-actions a {
+    width: 100%;
+
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header h1 {
+    font-size: 28px;
+  }
+
+  .dashboard-orders {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,210 @@
+/*=========================================================
+                    COMPARE PAGE
+=========================================================*/
+
+.compare-page {
+  padding: 100px 0;
+
+  background: #f8f9fb;
+
+  min-height: 100vh;
+}
+
+.compare-header {
+  text-align: center;
+
+  margin-bottom: 45px;
+}
+
+.compare-header h1 {
+  font-size: 42px;
+
+  font-weight: 800;
+
+  margin-bottom: 12px;
+}
+
+.compare-header p {
+  font-size: 16px;
+
+  color: #666;
+}
+
+/*=========================================================
+                    TABLE
+=========================================================*/
+
+.compare-table-wrapper {
+  overflow-x: auto;
+
+  background: #fff;
+
+  border-radius: 24px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.compare-table {
+  width: 100%;
+
+  min-width: 900px;
+
+  border-collapse: collapse;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 22px;
+
+  text-align: center;
+
+  border-bottom: 1px solid #ececec;
+}
+
+.compare-table th:first-child,
+.compare-table td:first-child {
+  font-weight: 700;
+
+  background: #fafafa;
+
+  text-align: left;
+}
+
+.compare-table th img {
+  width: 110px;
+
+  height: 110px;
+
+  border-radius: 18px;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+
+  transition: 0.35s;
+}
+
+.compare-table th img:hover {
+  transform: scale(1.05);
+}
+
+.compare-table h3 {
+  font-size: 18px;
+
+  margin-top: 10px;
+}
+
+/*=========================================================
+                    BUTTONS
+=========================================================*/
+
+.compare-table .btn-primary {
+  padding: 12px 22px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #ff6b00, #ff9800);
+
+  color: #fff;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+.compare-table .btn-primary:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 20px 40px rgba(255, 107, 0, 0.25);
+}
+
+/*=========================================================
+                EMPTY STATE
+=========================================================*/
+
+.compare-empty {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 80px 30px;
+
+  margin-top: 35px;
+
+  background: #fff;
+
+  border-radius: 24px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.compare-empty i {
+  font-size: 70px;
+
+  color: var(--primary);
+
+  margin-bottom: 25px;
+}
+
+.compare-empty h2 {
+  font-size: 32px;
+
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+.compare-empty p {
+  font-size: 16px;
+
+  color: #666;
+
+  margin-bottom: 30px;
+}
+
+/*=========================================================
+                    RESPONSIVE
+=========================================================*/
+
+@media (max-width: 992px) {
+  .compare-page {
+    padding: 70px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .compare-header h1 {
+    font-size: 34px;
+  }
+
+  .compare-table {
+    min-width: 750px;
+  }
+}
+
+@media (max-width: 480px) {
+  .compare-header h1 {
+    font-size: 28px;
+  }
+
+  .compare-table th,
+  .compare-table td {
+    padding: 15px;
+  }
+
+  .compare-table th img {
+    width: 80px;
+
+    height: 80px;
+  }
+}

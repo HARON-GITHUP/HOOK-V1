@@ -1,0 +1,296 @@
+/*=========================================================
+                ORDERS PAGE
+=========================================================*/
+
+.orders-page {
+  padding: 100px 0;
+
+  background: #f8f9fb;
+
+  min-height: 100vh;
+}
+
+/*=========================================================*/
+
+.orders-header {
+  text-align: center;
+
+  margin-bottom: 50px;
+}
+
+.orders-header h1 {
+  font-size: 42px;
+
+  font-weight: 800;
+
+  margin-bottom: 12px;
+
+  color: #111;
+}
+
+.orders-header p {
+  font-size: 16px;
+
+  color: #666;
+}
+
+/*=========================================================
+                ORDERS LIST
+=========================================================*/
+
+.orders-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 30px;
+}
+
+/*=========================================================
+                ORDER CARD
+=========================================================*/
+
+.order-card {
+  background: #fff;
+
+  padding: 30px;
+
+  border-radius: 28px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+
+  transition: 0.35s;
+}
+
+.order-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12);
+}
+
+/*=========================================================*/
+
+.order-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+}
+
+.order-top h2 {
+  font-size: 24px;
+
+  font-weight: 800;
+
+  margin-bottom: 8px;
+}
+
+.order-top p {
+  color: #777;
+
+  font-size: 15px;
+}
+/*=========================================================
+                STATUS
+=========================================================*/
+
+.status {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 8px 18px;
+
+  border-radius: 50px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+.status.delivered {
+  background: #d1fae5;
+
+  color: #047857;
+}
+
+.status.shipping {
+  background: #dbeafe;
+
+  color: #1d4ed8;
+}
+
+.status.pending {
+  background: #fef3c7;
+
+  color: #b45309;
+}
+
+/*=========================================================
+                ACTIONS
+=========================================================*/
+
+.order-actions {
+  display: flex;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+}
+
+.order-actions button {
+  height: 50px;
+
+  padding: 0 22px;
+
+  border-radius: 14px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.btn-primary {
+  border: none;
+
+  background: linear-gradient(135deg, #ff6b00, #ff9800);
+
+  color: #fff;
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 20px 40px rgba(255, 107, 0, 0.25);
+}
+
+.btn-outline {
+  border: 2px solid #ececec;
+
+  background: #fff;
+
+  color: #555;
+}
+
+.btn-outline:hover {
+  border-color: var(--primary);
+
+  color: var(--primary);
+
+  transform: translateY(-4px);
+}
+
+/*=========================================================
+                EMPTY STATE
+=========================================================*/
+
+.orders-empty {
+  text-align: center;
+
+  padding: 80px 30px;
+
+  background: #fff;
+
+  border-radius: 28px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.orders-empty i {
+  font-size: 70px;
+
+  color: var(--primary);
+
+  margin-bottom: 25px;
+}
+
+.orders-empty h2 {
+  font-size: 32px;
+
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+.orders-empty p {
+  font-size: 16px;
+
+  color: #666;
+
+  margin-bottom: 30px;
+}
+
+/*=========================================================
+                RESPONSIVE
+=========================================================*/
+
+@media (max-width: 992px) {
+  .order-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .orders-page {
+    padding: 70px 0;
+  }
+
+  .orders-header h1 {
+    font-size: 34px;
+  }
+
+  .order-card {
+    padding: 22px;
+  }
+
+  .order-top {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .order-actions {
+    flex-direction: column;
+  }
+
+  .order-actions button {
+    width: 100%;
+
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .orders-header h1 {
+    font-size: 28px;
+  }
+
+  .order-products {
+    justify-content: center;
+  }
+
+  .order-products img {
+    width: 70px;
+
+    height: 70px;
+  }
+}

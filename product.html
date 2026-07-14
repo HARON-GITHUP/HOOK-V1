@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>HOOK | Product Details</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/variables.css" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <link rel="stylesheet" href="assets/css/components.css" />
+
+    <link rel="stylesheet" href="assets/css/product.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header id="header">
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo"> HOOK </a>
+
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="shop.html">Shop</a></li>
+
+            <li><a href="#">Categories</a></li>
+
+            <li><a href="#">Sale</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+
+          <div class="header-icons">
+            <button class="icon-btn search-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button class="icon-btn wishlist-btn">
+              <i class="fa-regular fa-heart"></i>
+
+              <span class="wishlist-count badge">0</span>
+            </button>
+
+            <button class="icon-btn compare-btn">
+              <i class="fa-solid fa-scale-balanced"></i>
+
+              <span class="compare-count badge">0</span>
+            </button>
+
+            <button class="icon-btn cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+
+              <span class="cart-count badge">0</span>
+            </button>
+
+            <a href="login.html" class="login-btn"> Login </a>
+
+            <button id="darkMode">
+              <i class="fa-solid fa-moon"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= BREADCRUMB ================= -->
+
+    <section class="breadcrumb">
+      <div class="container">
+        <a href="index.html"> Home </a>
+
+        /
+
+        <a href="shop.html"> Shop </a>
+
+        /
+
+        <span> Product Details </span>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT ================= -->
+
+    <section class="product-page">
+      <div class="container">
+        <div class="product-layout">
+          <!-- ================= GALLERY ================= -->
+
+          <div class="product-gallery">
+            <div class="main-image">
+              <img
+                id="mainImage"
+                src="assets/images/products/bag1.webp"
+                alt="HOOK Backpack"
+              />
+            </div>
+
+            <div class="gallery-thumbs">
+              <img class="active" src="assets/images/products/bag1.webp" />
+
+              <img src="assets/images/products/bag2.webp" />
+
+              <img src="assets/images/products/bag3.webp" />
+
+              <img src="assets/images/products/bag4.webp" />
+            </div>
+          </div>
+
+          <!-- ================= INFO ================= -->
+
+          <div class="product-info">
+            <span class="product-brand"> HOOK </span>
+
+            <h1>Premium Leather Backpack</h1>
+
+            <div class="product-rating">
+              ★★★★★
+
+              <span> (284 Reviews) </span>
+            </div>
+
+            <div class="product-price">
+              <span class="new-price"> $120 </span>
+
+              <span class="old-price"> $160 </span>
+
+              <span class="discount"> 25% OFF </span>
+            </div>
+
+            <p class="product-short">
+              Premium genuine leather backpack suitable for work, travel and
+              everyday use. Elegant design with high durability.
+            </p>
+
+            <h3>Colors</h3>
+
+            <div class="color-options">
+              <span class="black active"></span>
+
+              <span class="brown"></span>
+
+              <span class="gray"></span>
+            </div>
+
+            <h3>Sizes</h3>
+
+            <div class="size-options">
+              <button class="active">S</button>
+
+              <button>M</button>
+
+              <button>L</button>
+
+              <button>XL</button>
+            </div>
+
+            <h3>Quantity</h3>
+
+            <div class="quantity-box">
+              <button class="minus">−</button>
+
+              <input type="number" value="1" min="1" />
+
+              <button class="plus">+</button>
+            </div>
+
+            <div class="product-buttons">
+              <button class="btn-primary add-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add To Cart
+              </button>
+
+              <button class="btn-outline wishlist">❤️ Wishlist</button>
+
+              <button class="btn-outline compare">⚖ Compare</button>
+            </div>
+            <!-- ================= SHARE ================= -->
+
+            <div class="share-section">
+              <h3>Share</h3>
+
+              <div class="share-buttons">
+                <a href="#" class="facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" class="twitter">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#" class="linkedin">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#" class="whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- ================= PRODUCT META ================= -->
+
+            <div class="product-meta">
+              <p>
+                <strong>SKU :</strong>
+
+                HB-1001
+              </p>
+
+              <p>
+                <strong>Category :</strong>
+
+                Backpack
+              </p>
+
+              <p>
+                <strong>Brand :</strong>
+
+                HOOK
+              </p>
+
+              <p>
+                <strong>Availability :</strong>
+
+                <span class="in-stock"> In Stock </span>
+              </p>
+            </div>
+
+            <!-- ================= SHIPPING ================= -->
+
+            <div class="shipping-box">
+              <div>
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <div>
+                  <h4>Free Shipping</h4>
+
+                  <p>Orders over $99</p>
+                </div>
+              </div>
+
+              <div>
+                <i class="fa-solid fa-rotate-left"></i>
+
+                <div>
+                  <h4>Easy Return</h4>
+
+                  <p>30 Days Return Policy</p>
+                </div>
+              </div>
+
+              <div>
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <div>
+                  <h4>Secure Payment</h4>
+
+                  <p>100% Protected Checkout</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT TABS ================= -->
+
+    <section class="product-tabs">
+      <div class="container">
+        <div class="tabs-buttons">
+          <button class="active">Description</button>
+
+          <button>Specifications</button>
+
+          <button>Reviews (284)</button>
+
+          <button>FAQ</button>
+        </div>
+
+        <div class="tab-content active">
+          <p>
+            The HOOK Premium Leather Backpack is designed for professionals and
+            travelers. Made from premium leather with multiple compartments,
+            laptop protection, water resistance and ergonomic shoulder straps.
+            Perfect for office, university and travel.
+          </p>
+        </div>
+
+        <div class="tab-content">
+          <table class="spec-table">
+            <tr>
+              <td>Material</td>
+
+              <td>Premium Leather</td>
+            </tr>
+
+            <tr>
+              <td>Weight</td>
+
+              <td>1.2 Kg</td>
+            </tr>
+
+            <tr>
+              <td>Capacity</td>
+
+              <td>35 L</td>
+            </tr>
+
+            <tr>
+              <td>Laptop</td>
+
+              <td>Up To 17"</td>
+            </tr>
+
+            <tr>
+              <td>Warranty</td>
+
+              <td>2 Years</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="tab-content">
+          <div class="review-card">
+            <h4>Mohamed ★★★★★</h4>
+
+            <p>Amazing quality and premium finishing.</p>
+          </div>
+
+          <div class="review-card">
+            <h4>Ahmed ★★★★★</h4>
+
+            <p>Worth every dollar.</p>
+          </div>
+        </div>
+
+        <div class="tab-content">
+          <p>Frequently Asked Questions will appear here.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ================= RELATED PRODUCTS ================= -->
+
+    <section class="related-products">
+      <div class="container">
+        <div class="section-title">
+          <h2>Related Products</h2>
+
+          <p>You may also like these products</p>
+        </div>
+
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <img src="assets/images/products/bag5.webp" alt="" />
+
+              <div class="product-actions">
+                <button class="wishlist-btn">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <button class="compare-btn">
+                  <i class="fa-solid fa-scale-balanced"></i>
+                </button>
+
+                <button class="quickview-btn">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <div class="brand">HOOK</div>
+
+              <h3 class="product-title">Urban Backpack</h3>
+
+              <div class="rating">
+                ★★★★★
+
+                <span>(210)</span>
+              </div>
+
+              <div class="price">
+                <span class="price-new"> $150 </span>
+              </div>
+
+              <button class="cart-btn">Add To Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="assets/images/products/bag6.webp" alt="" />
+
+              <div class="product-actions">
+                <button class="wishlist-btn">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <button class="compare-btn">
+                  <i class="fa-solid fa-scale-balanced"></i>
+                </button>
+
+                <button class="quickview-btn">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <div class="brand">HOOK</div>
+
+              <h3 class="product-title">Travel Duffel</h3>
+
+              <div class="rating">
+                ★★★★★
+
+                <span>(188)</span>
+              </div>
+
+              <div class="price">
+                <span class="price-new"> $185 </span>
+              </div>
+
+              <button class="cart-btn">Add To Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="assets/images/products/bag7.webp" alt="" />
+
+              <div class="product-actions">
+                <button class="wishlist-btn">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <button class="compare-btn">
+                  <i class="fa-solid fa-scale-balanced"></i>
+                </button>
+
+                <button class="quickview-btn">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <div class="brand">HOOK</div>
+
+              <h3 class="product-title">Business Backpack</h3>
+
+              <div class="rating">
+                ★★★★★
+
+                <span>(305)</span>
+              </div>
+
+              <div class="price">
+                <span class="price-new"> $210 </span>
+              </div>
+
+              <button class="cart-btn">Add To Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="assets/images/products/bag8.webp" alt="" />
+
+              <div class="product-actions">
+                <button class="wishlist-btn">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <button class="compare-btn">
+                  <i class="fa-solid fa-scale-balanced"></i>
+                </button>
+
+                <button class="quickview-btn">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <div class="brand">HOOK</div>
+
+              <h3 class="product-title">Classic Leather Bag</h3>
+
+              <div class="rating">
+                ★★★★★
+
+                <span>(412)</span>
+              </div>
+
+              <div class="price">
+                <span class="price-new"> $135 </span>
+              </div>
+
+              <button class="cart-btn">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RECENTLY VIEWED ================= -->
+
+    <section class="recently-viewed">
+      <div class="container">
+        <div class="section-title">
+          <h2>Recently Viewed</h2>
+        </div>
+
+        <div class="recent-products">
+          <!-- سيتم ملؤها بواسطة JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <h2>HOOK</h2>
+
+            <p>
+              Premium Bags & Accessories with modern design and premium quality.
+            </p>
+          </div>
+
+          <div>
+            <h3>Quick Links</h3>
+
+            <ul>
+              <li><a href="index.html">Home</a></li>
+
+              <li><a href="shop.html">Shop</a></li>
+
+              <li><a href="about.html">About</a></li>
+
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Customer Service</h3>
+
+            <ul>
+              <li><a href="#">Shipping</a></li>
+
+              <li><a href="#">Returns</a></li>
+
+              <li><a href="#">Privacy Policy</a></li>
+
+              <li><a href="#">Terms</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Contact</h3>
+
+            <p>support@hook.com</p>
+
+            <p>+20 100 000 0000</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">© 2026 HOOK. All Rights Reserved.</div>
+      </div>
+    </footer>
+
+    <!-- ================= DRAWERS ================= -->
+
+    <div class="drawer-overlay"></div>
+
+    <div class="cart-drawer"></div>
+
+    <div class="compare-drawer"></div>
+
+    <div class="search-popup">
+      <div class="search-results"></div>
+    </div>
+
+    <div class="quickview-modal">
+      <div class="quickview-content"></div>
+    </div>
+
+    <button class="back-top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/wishlist.js"></script>
+    <script src="assets/js/compare.js"></script>
+    <script src="assets/js/product.js"></script>
+  </body>
+</html>

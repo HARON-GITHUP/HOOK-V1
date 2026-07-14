@@ -1,0 +1,1096 @@
+/*==================================================
+            HOOK UI KIT
+            PREMIUM BUTTONS
+==================================================*/
+
+.btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 18px 38px;
+
+  border-radius: 18px;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  position: relative;
+
+  overflow: hidden;
+
+  letter-spacing: 0.5px;
+}
+
+/*=========================
+PRIMARY
+=========================*/
+
+.btn-primary {
+  background: linear-gradient(135deg, #ff6b00, #ff9800);
+
+  color: #fff;
+
+  box-shadow: 0 18px 40px rgba(255, 107, 0, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 30px 60px rgba(255, 107, 0, 0.45);
+}
+
+/*=========================
+SECONDARY
+=========================*/
+
+.btn-secondary {
+  background: #111;
+
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #000;
+
+  transform: translateY(-8px);
+}
+
+/*=========================
+OUTLINE
+=========================*/
+
+.btn-outline {
+  background: transparent;
+
+  border: 2px solid var(--primary);
+
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+
+  color: #fff;
+}
+
+/*=========================
+GLASS
+=========================*/
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  color: #fff;
+}
+
+.btn-glass:hover {
+  background: #fff;
+
+  color: #111;
+}
+
+/*=========================
+GRADIENT
+=========================*/
+
+.btn-gradient {
+  background: linear-gradient(90deg, #ff6b00, #ff9800, #ffd54f);
+
+  background-size: 300%;
+
+  color: #fff;
+
+  animation: gradientMove 6s infinite;
+}
+
+/*=========================
+GHOST
+=========================*/
+
+.btn-ghost {
+  background: #f4f4f4;
+
+  color: #111;
+}
+
+.btn-ghost:hover {
+  background: #111;
+
+  color: #fff;
+}
+
+/*=========================
+ICON BUTTON
+=========================*/
+
+.btn-icon {
+  width: 56px;
+
+  height: 56px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 20px;
+
+  background: #fff;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.btn-icon:hover {
+  background: var(--primary);
+
+  color: #fff;
+
+  transform: rotate(360deg);
+}
+
+/*=========================
+RIPPLE
+=========================*/
+
+.btn::before {
+  content: "";
+
+  position: absolute;
+
+  width: 12px;
+
+  height: 12px;
+
+  background: #fff;
+
+  border-radius: 50%;
+
+  transform: scale(0);
+
+  opacity: 0.5;
+
+  transition: 0.6s;
+}
+
+.btn:active::before {
+  transform: scale(45);
+
+  opacity: 0;
+}
+
+/*=========================
+GRADIENT ANIMATION
+=========================*/
+
+@keyframes gradientMove {
+  0% {
+    background-position: left;
+  }
+
+  100% {
+    background-position: right;
+  }
+}
+/*=====================================================
+        HOOK PRODUCT CARD
+=====================================================*/
+
+.product-card {
+  position: relative;
+
+  background: #fff;
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  transition: 0.45s;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+
+  flex-direction: column;
+
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-15px);
+
+  box-shadow: 0 35px 80px rgba(0, 0, 0, 0.15);
+}
+
+/*============================*/
+
+.product-image {
+  position: relative;
+
+  height: 340px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #fafafa;
+
+  overflow: hidden;
+}
+
+/*============================*/
+
+.product-image img {
+  width: 78%;
+
+  transition: 0.7s;
+}
+
+.product-card:hover img {
+  transform: scale(1.12) rotate(-3deg);
+}
+
+/*============================*/
+
+.product-image::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.04));
+}
+
+/*============================*/
+
+.product-info {
+  padding: 28px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  flex: 1;
+}
+
+/*============================*/
+
+.brand {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  color: #999;
+
+  margin-bottom: 10px;
+}
+
+/*============================*/
+
+.product-title {
+  font-size: 22px;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+
+  margin-bottom: 15px;
+
+  transition: 0.35s;
+}
+
+.product-card:hover .product-title {
+  color: var(--primary);
+}
+
+/*============================*/
+
+.rating {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.rating i {
+  color: #ffb400;
+
+  font-size: 15px;
+}
+
+.rating span {
+  font-size: 14px;
+
+  color: #666;
+}
+
+/*============================*/
+
+.price {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: auto;
+
+  margin-bottom: 20px;
+}
+
+.price-new {
+  font-size: 30px;
+
+  font-weight: 800;
+
+  color: var(--primary);
+}
+
+.price-old {
+  font-size: 17px;
+
+  text-decoration: line-through;
+
+  color: #aaa;
+}
+
+/*============================*/
+
+.stock {
+  font-size: 14px;
+
+  color: #28a745;
+
+  font-weight: 600;
+
+  margin-bottom: 20px;
+}
+
+/*============================*/
+
+.cart-btn {
+  height: 58px;
+
+  border-radius: 18px;
+
+  background: #111;
+
+  color: #fff;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  transition: 0.35s;
+}
+
+.cart-btn:hover {
+  background: var(--primary);
+
+  transform: translateY(-4px);
+}
+
+/*============================*/
+
+.product-actions {
+  position: absolute;
+
+  top: 20px;
+
+  right: -70px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  transition: 0.45s;
+
+  z-index: 20;
+}
+
+.product-card:hover .product-actions {
+  right: 20px;
+}
+
+/*============================*/
+
+.product-actions button {
+  width: 48px;
+
+  height: 48px;
+
+  border-radius: 50%;
+
+  background: #fff;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+
+  font-size: 18px;
+
+  transition: 0.35s;
+}
+
+.product-actions button:hover {
+  background: var(--primary);
+
+  color: #fff;
+
+  transform: rotate(360deg) scale(1.08);
+}
+
+/*============================*/
+
+.discount-badge {
+  position: absolute;
+
+  left: 20px;
+
+  top: 20px;
+
+  padding: 10px 16px;
+
+  border-radius: 50px;
+
+  background: #ff3b30;
+
+  color: #fff;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  z-index: 5;
+}
+
+/*============================*/
+
+.new-badge {
+  position: absolute;
+
+  left: 20px;
+
+  top: 65px;
+
+  padding: 10px 16px;
+
+  border-radius: 50px;
+
+  background: #18a558;
+
+  color: #fff;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  z-index: 5;
+}
+/*==================================================
+        PREMIUM PRODUCT HOVER EFFECT
+===================================================*/
+
+.product-card {
+  transform-style: preserve-3d;
+
+  perspective: 1200px;
+
+  cursor: pointer;
+}
+
+/*======================================*/
+
+.product-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: radial-gradient(
+    circle at top,
+
+    rgba(255, 107, 0, 0.12),
+    transparent 65%
+  );
+
+  opacity: 0;
+
+  transition: 0.45s;
+
+  z-index: 1;
+}
+
+/*======================================*/
+
+.product-card:hover::before {
+  opacity: 1;
+}
+
+/*======================================*/
+
+.product-card:hover {
+  transform: translateY(-18px) rotateX(3deg) rotateY(-3deg);
+}
+
+/*======================================*/
+
+.product-image {
+  transition: 0.5s;
+
+  transform-style: preserve-3d;
+}
+
+/*======================================*/
+
+.product-card:hover .product-image {
+  transform: translateZ(35px);
+}
+
+/*======================================*/
+
+.product-card:hover img {
+  transform: scale(1.15) rotate(-4deg) translateY(-10px);
+}
+
+/*======================================*/
+
+.product-info {
+  transition: 0.45s;
+
+  position: relative;
+
+  z-index: 5;
+}
+
+/*======================================*/
+
+.product-card:hover .product-info {
+  transform: translateY(-10px);
+}
+
+/*======================================*/
+
+.brand {
+  transition: 0.35s;
+}
+
+.product-card:hover .brand {
+  letter-spacing: 3px;
+
+  color: var(--primary);
+}
+
+/*======================================*/
+
+.price {
+  transition: 0.45s;
+}
+
+.product-card:hover .price {
+  transform: translateY(-5px);
+}
+
+/*======================================*/
+
+.cart-btn {
+  overflow: hidden;
+
+  position: relative;
+}
+
+.cart-btn::before {
+  content: "";
+
+  position: absolute;
+
+  left: -100%;
+
+  top: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+
+  transition: 0.6s;
+}
+
+.cart-btn:hover::before {
+  left: 100%;
+}
+
+/*======================================*/
+
+.product-actions button {
+  opacity: 0;
+
+  transform: translateX(40px) scale(0.8);
+}
+
+/*======================================*/
+
+.product-card:hover .product-actions button {
+  opacity: 1;
+
+  transform: translateX(0) scale(1);
+}
+
+.product-actions button:nth-child(1) {
+  transition: 0.25s;
+}
+
+.product-actions button:nth-child(2) {
+  transition: 0.4s;
+}
+
+.product-actions button:nth-child(3) {
+  transition: 0.55s;
+}
+
+.product-actions button:nth-child(4) {
+  transition: 0.7s;
+}
+
+/*======================================*/
+
+.rating {
+  transition: 0.4s;
+
+  opacity: 0.8;
+}
+
+.product-card:hover .rating {
+  opacity: 1;
+
+  transform: translateX(6px);
+}
+
+/*======================================*/
+
+.discount-badge,
+.new-badge {
+  transition: 0.4s;
+}
+
+.product-card:hover .discount-badge {
+  transform: scale(1.08);
+}
+
+.product-card:hover .new-badge {
+  transform: scale(1.08);
+}
+
+/*======================================*/
+
+.product-card::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: 0;
+
+  width: 100%;
+
+  height: 4px;
+
+  background: linear-gradient(90deg, #ff6b00, #ff9800, #ffd54f);
+
+  transform: scaleX(0);
+
+  transform-origin: left;
+
+  transition: 0.4s;
+}
+
+.product-card:hover::after {
+  transform: scaleX(1);
+}
+/*=====================================================
+            PREMIUM CURSOR
+=====================================================*/
+
+body {
+  cursor: none;
+}
+
+/*==============================*/
+
+.cursor {
+  position: fixed;
+
+  width: 14px;
+
+  height: 14px;
+
+  border-radius: 50%;
+
+  background: var(--primary);
+
+  pointer-events: none;
+
+  z-index: 999999;
+
+  transform: translate(-50%, -50%);
+
+  transition:
+    transform 0.08s linear,
+    width 0.25s,
+    height 0.25s,
+    background 0.25s;
+}
+
+/*==============================*/
+
+.cursor-ring {
+  position: fixed;
+
+  width: 42px;
+
+  height: 42px;
+
+  border-radius: 50%;
+
+  border: 2px solid rgba(255, 107, 0, 0.35);
+
+  pointer-events: none;
+
+  z-index: 999998;
+
+  transform: translate(-50%, -50%);
+
+  transition:
+    transform 0.15s linear,
+    width 0.25s,
+    height 0.25s,
+    border-color 0.25s;
+}
+
+/*==============================*/
+
+.cursor.active {
+  width: 22px;
+
+  height: 22px;
+
+  background: #fff;
+
+  mix-blend-mode: difference;
+}
+
+/*==============================*/
+
+.cursor-ring.active {
+  width: 70px;
+
+  height: 70px;
+
+  border-color: var(--primary);
+}
+
+/*==============================*/
+
+.cursor.click {
+  transform: translate(-50%, -50%) scale(0.6);
+}
+
+/*==============================*/
+
+.cursor-ring.click {
+  transform: translate(-50%, -50%) scale(0.75);
+}
+
+/*==============================
+BUTTON HOVER
+==============================*/
+
+a:hover ~ .cursor,
+button:hover ~ .cursor {
+  width: 18px;
+
+  height: 18px;
+}
+
+/*==============================
+IMAGE HOVER
+==============================*/
+
+img:hover ~ .cursor {
+  width: 30px;
+
+  height: 30px;
+
+  background: #fff;
+
+  mix-blend-mode: difference;
+}
+
+/*==============================
+TEXT HOVER
+==============================*/
+
+h1:hover ~ .cursor,
+h2:hover ~ .cursor,
+h3:hover ~ .cursor {
+  width: 26px;
+
+  height: 26px;
+}
+
+/*=====================================================
+            MOUSE GLOW
+=====================================================*/
+
+.mouse-glow {
+  position: fixed;
+
+  width: 320px;
+
+  height: 320px;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  background: radial-gradient(circle, rgba(255, 107, 0, 0.18), transparent 70%);
+
+  filter: blur(35px);
+
+  z-index: -1;
+
+  transform: translate(-50%, -50%);
+
+  transition: transform 0.12s linear;
+}
+
+/*=====================================================
+        CUSTOM SCROLLBAR
+=====================================================*/
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f2f2f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff6b00, #ff9800);
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #111;
+}
+/*=========================================================
+                    PREMIUM LOADER
+=========================================================*/
+
+.loading-screen {
+  position: fixed;
+
+  inset: 0;
+
+  background: #0d0d0d;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-direction: column;
+
+  z-index: 999999;
+
+  overflow: hidden;
+
+  transition: 1s ease;
+}
+
+/*========================================*/
+
+.loading-screen.hide {
+  opacity: 0;
+
+  visibility: hidden;
+}
+
+/*========================================*/
+
+.loader-logo {
+  font-size: 90px;
+
+  font-weight: 900;
+
+  letter-spacing: 15px;
+
+  color: #fff;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+/*========================================*/
+
+.loader-logo span {
+  display: inline-block;
+
+  opacity: 0;
+
+  transform: translateY(100px);
+
+  animation: logoLetter 0.6s forwards;
+}
+
+.loader-logo span:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.loader-logo span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loader-logo span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.loader-logo span:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+/*========================================*/
+
+.loader-line {
+  margin-top: 40px;
+
+  width: 260px;
+
+  height: 5px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  overflow: hidden;
+}
+
+/*========================================*/
+
+.loader-progress {
+  height: 100%;
+
+  width: 0;
+
+  background: linear-gradient(90deg, #ff6b00, #ff9800, #ffd54f);
+
+  animation: loading 2.2s forwards;
+}
+
+/*========================================*/
+
+.loader-text {
+  margin-top: 35px;
+
+  letter-spacing: 5px;
+
+  color: #bbb;
+
+  font-size: 15px;
+
+  text-transform: uppercase;
+}
+
+/*========================================*/
+
+.loading-bg {
+  position: absolute;
+
+  width: 900px;
+
+  height: 900px;
+
+  border-radius: 50%;
+
+  background: radial-gradient(circle, rgba(255, 107, 0, 0.18), transparent 70%);
+
+  filter: blur(45px);
+
+  animation: pulseGlow 5s infinite;
+}
+
+/*=========================================================
+                    KEYFRAMES
+=========================================================*/
+
+@keyframes logoLetter {
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+@keyframes loading {
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes pulseGlow {
+  0% {
+    transform: scale(1);
+
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: scale(1.15);
+
+    opacity: 0.9;
+  }
+
+  100% {
+    transform: scale(1);
+
+    opacity: 0.5;
+  }
+}
